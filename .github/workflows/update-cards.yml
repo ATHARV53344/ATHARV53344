@@ -1,0 +1,50 @@
+name: Update README cards
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+      - uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&title_color=a3e635&text_color=ffffff&icon_color=22d3ee&bg_color=1a2e05&hide_border=true
+          path: profile/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&title_color=a3e635&text_color=ffffff&icon_color=22d3ee&bg_color=1a2e05&hide_border=true
+          path: profile/top-langs.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=DEEPFAKE-DETECTION&title_color=a3e635&text_color=ffffff&icon_color=22d3ee&bg_color=1a2e05&hide_border=true
+          path: profile/deepfake.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=WhyOpen&title_color=a3e635&text_color=ffffff&icon_color=22d3ee&bg_color=1a2e05&hide_border=true
+          path: profile/whyopen.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+      - uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=${{ github.repository_owner }}&repo=Child_Tracking_System&title_color=a3e635&text_color=ffffff&icon_color=22d3ee&bg_color=1a2e05&hide_border=true
+          path: profile/child-tracking.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Commit cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile/*.svg
+          git commit -m "Update README cards" || exit 0
+          git push
