@@ -1,36 +1,41 @@
-# Hi <img src="https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif" width="30" alt="waving hand" /> I’m Atharv
+<img src="./header.svg" width="100%" alt="Atharv Varshney: AI/ML, Computer Vision, Web3" />
 
-### Web Developer · Blockchain Enthusiast · B.Tech Student
+<p align="center">
+<a href="https://www.linkedin.com/in/atharv-varshney-67991b283/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="https://gitlab.com/ATHARV53344"><img src="https://img.shields.io/badge/GitLab-0d1117?style=for-the-badge&logo=gitlab" alt="GitLab" /></a>
+<a href="mailto:kumaratharv53344@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail" alt="Email" /></a>
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/atharv-varshney-67991b283/)
-[![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)](https://gitlab.com/ATHARV53344)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kumaratharv53344@gmail.com)
+## 🧠 `whoami`
 
-I build real-world projects across web development, machine learning and blockchain, and I’ve deployed smart contracts and built decentralized apps.
+```python
+atharv = {
+    "role": "B.Tech student and developer",
+    "location": "New Delhi, India",
+    "building": ["video authenticity detection",
+                 "unauthorized construction monitoring (geospatial)"],
+    "exploring": ["obstacle detection for visually impaired people"],
+    "learning": ["ML algorithms", "FastAPI", "Rust", "Web3"],
+    "open_to": "collaborations that demand rigorous thinking",
+    "beyond_code": ["community management", "outreach and events"],
+    "secret": "Batman (don't tell anyone)",
+}
+```
 
-- 🌍 Based in New Delhi, India
-- 🧠 Learning FastAPI, Rust, Web3 and machine learning algorithms
-- 👥 Looking to collaborate on interesting projects that demand rigorous thinking
-- 🦇 I’m secretly Batman… but don’t tell anyone
+## ⚙️ `tech_stack`
 
-<details>
-<summary><b>🚀 What I’ve been working on</b></summary>
+**ML & Tools**
 
-- Machine learning models for video authenticity detection
-- Systems that monitor unauthorized construction using geospatial data
-- Exploring obstacle detection for visually impaired people with computer vision
-
-</details>
-
-<details>
-<summary><b>🤝 Beyond code</b></summary>
-
-- Managing a large online community
-- Contributing to outreach and event initiatives
-
-</details>
-
-## 🛠️ Tech Stack
+<p>
+<a href="https://www.tensorflow.org/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tensorflow-colored.svg" alt="TensorFlow" title="TensorFlow" width="36" height="36" /></a>
+<a href="https://huggingface.co/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/huggingface-colored.svg" alt="Hugging Face" title="Hugging Face" width="36" height="36" /></a>
+<a href="https://git-scm.com/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" alt="Git" title="Git" width="36" height="36" /></a>
+<a href="https://www.docker.com/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/docker-colored.svg" alt="Docker" title="Docker" width="36" height="36" /></a>
+<a href="https://www.linux.org/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/linux-colored.svg" alt="Linux" title="Linux" width="36" height="36" /></a>
+<a href="https://ubuntu.com/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/ubuntu-colored.svg" alt="Ubuntu" title="Ubuntu" width="36" height="36" /></a>
+<a href="https://code.visualstudio.com/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg" alt="VS Code" title="VS Code" width="36" height="36" /></a>
+<a href="https://www.figma.com/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/figma-colored.svg" alt="Figma" title="Figma" width="36" height="36" /></a>
+</p>
 
 **Languages**
 
@@ -41,6 +46,18 @@ I build real-world projects across web development, machine learning and blockch
 <a href="https://www.oracle.com/java/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/java-colored.svg" alt="Java" title="Java" width="36" height="36" /></a>
 <a href="https://en.cppreference.com/w/c"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/c-colored.svg" alt="C" title="C" width="36" height="36" /></a>
 <a href="https://www.rust-lang.org/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/rust-colored-dark.svg" alt="Rust" title="Rust" width="36" height="36" /></a>
+</p>
+
+**Backend & Databases**
+
+<p>
+<a href="https://nodejs.org/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" alt="Node.js" title="Node.js" width="36" height="36" /></a>
+<a href="https://expressjs.com/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/express-colored-dark.svg" alt="Express" title="Express" width="36" height="36" /></a>
+<a href="https://fastapi.tiangolo.com/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/fastapi-colored.svg" alt="FastAPI" title="FastAPI" width="36" height="36" /></a>
+<a href="https://www.mongodb.com/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mongodb-colored.svg" alt="MongoDB" title="MongoDB" width="36" height="36" /></a>
+<a href="https://www.mysql.com/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" alt="MySQL" title="MySQL" width="36" height="36" /></a>
+<a href="https://supabase.com/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/supabase-colored.svg" alt="Supabase" title="Supabase" width="36" height="36" /></a>
+<a href="https://appwrite.io/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/appwrite-colored-dark.svg" alt="Appwrite" title="Appwrite" width="36" height="36" /></a>
 </p>
 
 **Frontend**
@@ -57,18 +74,6 @@ I build real-world projects across web development, machine learning and blockch
 <a href="https://ui.shadcn.com/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/shadcnui-colored.svg" alt="shadcn/ui" title="shadcn/ui" width="36" height="36" /></a>
 </p>
 
-**Backend & Databases**
-
-<p>
-<a href="https://nodejs.org/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" alt="Node.js" title="Node.js" width="36" height="36" /></a>
-<a href="https://expressjs.com/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/express-colored-dark.svg" alt="Express" title="Express" width="36" height="36" /></a>
-<a href="https://fastapi.tiangolo.com/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/fastapi-colored.svg" alt="FastAPI" title="FastAPI" width="36" height="36" /></a>
-<a href="https://www.mongodb.com/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mongodb-colored.svg" alt="MongoDB" title="MongoDB" width="36" height="36" /></a>
-<a href="https://www.mysql.com/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" alt="MySQL" title="MySQL" width="36" height="36" /></a>
-<a href="https://supabase.com/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/supabase-colored.svg" alt="Supabase" title="Supabase" width="36" height="36" /></a>
-<a href="https://appwrite.io/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/appwrite-colored-dark.svg" alt="Appwrite" title="Appwrite" width="36" height="36" /></a>
-</p>
-
 **Web3**
 
 <p>
@@ -79,34 +84,20 @@ I build real-world projects across web development, machine learning and blockch
 <a href="https://hardhat.org/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/hardhat-colored.svg" alt="Hardhat" title="Hardhat" width="36" height="36" /></a>
 <a href="https://web3js.readthedocs.io/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/web3js-colored.svg" alt="Web3.js" title="Web3.js" width="36" height="36" /></a>
 <a href="https://metamask.io/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/metamask-colored.svg" alt="MetaMask" title="MetaMask" width="36" height="36" /></a>
-<a href="https://ipfs.io/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/ipfs-colored-dark.svg" alt="IPFS" title="IPFS" width="36" height="36" /></a>
+<a href="https://ipfs.io/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/ipfs-colored.svg" alt="IPFS" title="IPFS" width="36" height="36" /></a>
 <a href="https://uniswap.org/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/uniswap-colored.svg" alt="Uniswap" title="Uniswap" width="36" height="36" /></a>
 </p>
 
-**ML & Tools**
+## 📈 `metrics`
 
-<p>
-<a href="https://www.tensorflow.org/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tensorflow-colored.svg" alt="TensorFlow" title="TensorFlow" width="36" height="36" /></a>
-<a href="https://huggingface.co/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/huggingface-colored.svg" alt="Hugging Face" title="Hugging Face" width="36" height="36" /></a>
-<a href="https://git-scm.com/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" alt="Git" title="Git" width="36" height="36" /></a>
-<a href="https://www.docker.com/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/docker-colored.svg" alt="Docker" title="Docker" width="36" height="36" /></a>
-<a href="https://www.linux.org/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/linux-colored.svg" alt="Linux" title="Linux" width="36" height="36" /></a>
-<a href="https://ubuntu.com/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/ubuntu-colored.svg" alt="Ubuntu" title="Ubuntu" width="36" height="36" /></a>
-<a href="https://code.visualstudio.com/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg" alt="VS Code" title="VS Code" width="36" height="36" /></a>
-<a href="https://www.figma.com/"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/figma-colored.svg" alt="Figma" title="Figma" width="36" height="36" /></a>
+<p align="center">
+<img width="56%" src="./profile/stats.svg" alt="GitHub stats" />
+<img width="42%" src="./profile/top-langs.svg" alt="Top languages" />
 </p>
 
-## 📊 GitHub Stats
+## 🚀 `featured_projects`
 
-<p>
-<img src="./profile/stats.svg" alt="GitHub stats" />
-<img src="./profile/top-langs.svg" alt="Top languages" />
-</p>
-
-## 📌 Top Repositories
-
-<p>
-<a href="https://github.com/ATHARV53344/DEEPFAKE-DETECTION"><img src="./profile/deepfake.svg" alt="DEEPFAKE-DETECTION" /></a>
-<a href="https://github.com/ATHARV53344/WhyOpen"><img src="./profile/whyopen.svg" alt="WhyOpen" /></a>
-<a href="https://github.com/ATHARV53344/Child_Tracking_System"><img src="./profile/child-tracking.svg" alt="Child_Tracking_System" /></a>
+<p align="center">
+<a href="https://github.com/ATHARV53344/DEEPFAKE-DETECTION"><img width="49%" src="./profile/deepfake.svg" alt="DEEPFAKE-DETECTION" /></a>
+<a href="https://github.com/ATHARV53344/WhyOpen"><img width="49%" src="./profile/whyopen.svg" alt="WhyOpen" /></a>
 </p>
